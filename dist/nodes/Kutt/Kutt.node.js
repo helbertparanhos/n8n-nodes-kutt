@@ -306,11 +306,14 @@ class Kutt {
         headers: {
           "X-Api-Key": apiKey,
           "Content-Type": "application/json",
+          "Accept": "application/json",
         },
-        json: true,
       };
-      if (body) options.body = body;
-      return this.helpers.request(options);
+      if (body) {
+        options.body = JSON.stringify(body);
+      }
+      const response = await this.helpers.httpRequest(options);
+      return response;
     };
 
     for (let i = 0; i < items.length; i++) {
