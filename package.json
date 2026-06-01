@@ -1,0 +1,32 @@
+{
+  "name": "n8n-nodes-kutt",
+  "version": "1.0.0",
+  "description": "N8N community node for Kutt — self-hosted URL shortener",
+  "keywords": ["n8n-community-node-package", "kutt", "url-shortener"],
+  "license": "MIT",
+  "homepage": "https://github.com/helbertparanhos/n8n-nodes-kutt",
+  "author": {
+    "name": "helbertparanhos"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/helbertparanhos/n8n-nodes-kutt.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "lint": "echo 'no lint configured'"
+  },
+  "files": ["dist", "index.js"],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/KuttApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Kutt/Kutt.node.js"
+    ]
+  },
+  "devDependencies": {
+    "n8n-workflow": ">=1.0.0"
+  }
+}
