@@ -20,7 +20,7 @@ class KuttApi {
         displayName: "Base URL",
         name: "baseUrl",
         type: "string",
-        default: "https://links.stratacademy.com.br",
+        default: "https://kutt.to",
         description: "URL da sua instância Kutt (sem barra no final)",
         required: true,
       },
